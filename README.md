@@ -26,6 +26,10 @@ Run `npm test` and `npm run build` in `api`, then `npm run build` in `web`. With
 
 The current alpha uses a shared local workspace. Staff roles, customer accounts, reminders, scheduling slots, rescheduling and notification providers remain incomplete.
 
+## Interface preview
+
+[View the local interface screenshot](./screenshots/workspace.png). Example data is used where applicable.
+
 ## License
 
 MIT, by Kevin Hakizimana.
